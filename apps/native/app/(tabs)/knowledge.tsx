@@ -7,8 +7,8 @@ export default function KnowledgeScreen() {
 
   return (
     <View style={[styles.container, { paddingTop: insets.top }]}>
-      <Ionicons color="#999" name="library-outline" size={48} />
-      <Text style={styles.title}>知识库</Text>
+      <Ionicons color="#999" name="bookmark-outline" size={48} />
+      <Text style={styles.title}>收藏</Text>
       <Text style={styles.subtitle}>即将推出</Text>
     </View>
   )
