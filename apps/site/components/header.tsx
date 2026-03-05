@@ -20,8 +20,9 @@ export const HeroHeader = ({ previewMode, onPreviewModeChange }: HeroHeaderProps
   const { locale, setLocale, t } = useSiteI18n()
 
   const menuItems = [
-    { name: t.nav.features, href: "#link" },
+    { name: t.nav.features, href: "/" },
     { name: t.nav.solutions, href: "/price" },
+    { name: t.nav.changelog, href: "/changelog" },
     { name: t.nav.platform, href: "#link" },
     { name: t.nav.roadmap, href: "#link" },
   ]
