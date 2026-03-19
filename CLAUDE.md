@@ -163,13 +163,17 @@ Turborepo 会缓存构建结果以加速后续构建。如果遇到缓存问题�
 - 删除 `.turbo` 目录
 - 运行 `pnpm clean` 清理所有缓存
 
-完成一段任务 在项目根目录运行：
-```bash
-先pnpm format
-后pnpm check
-``` 
+完成任务后，需要检查代码和格式化
+
+# 代码检查和格式化
+pnpm lint          # 使用 Biome 进行 lint
+pnpm format        # 使用 Biome 格式化代码
+pnpm check         # 使用 Ultracite 检查
+pnpm fix           # 使用 Ultracite 修复
+
 以确保代码质量。
 
+如果开始 plan mode,将 plan.md 放在docs/plans目录下面
 
 
 ## 参考
